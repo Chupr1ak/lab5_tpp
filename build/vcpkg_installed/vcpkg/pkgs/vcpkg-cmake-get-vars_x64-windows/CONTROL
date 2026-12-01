@@ -1,0 +1,6 @@
+Package: vcpkg-cmake-get-vars
+Version: 2025-05-29
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: f30473ab100b27c33ed1702ee2d081237c2502abfbeea148a5535a361c4bc13c

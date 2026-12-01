@@ -1,0 +1,23 @@
+[
+  {
+    "name": "freetype2",
+    "type": "pkgconfig",
+    "version": "26.7.20",
+    "compile_args": [
+      "-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/debug/../include",
+      "-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/debug/../include/libpng16"
+    ],
+    "link_args": [
+      "D:/SFML_Lab/build/vcpkg_installed/x64-windows/debug/lib/freetyped.lib"
+    ],
+    "include_directories": [],
+    "sources": [],
+    "extra_files": [],
+    "dependencies": [],
+    "depends": [],
+    "meson_variables": [
+      "freetype_dep",
+      "check_deps"
+    ]
+  }
+]

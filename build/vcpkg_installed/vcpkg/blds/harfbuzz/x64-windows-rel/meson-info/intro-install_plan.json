@@ -1,0 +1,315 @@
+{
+  "targets": {
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\harfbuzz.dll": {
+      "destination": "{libdir_shared}\\harfbuzz.dll",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src/harfbuzz.lib": {
+      "destination": "{libdir_shared}\\harfbuzz.lib",
+      "tag": "devel",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\harfbuzz-subset.dll": {
+      "destination": "{libdir_shared}\\harfbuzz-subset.dll",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src/harfbuzz-subset.lib": {
+      "destination": "{libdir_shared}\\harfbuzz-subset.lib",
+      "tag": "devel",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\harfbuzz-raster.dll": {
+      "destination": "{libdir_shared}\\harfbuzz-raster.dll",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src/harfbuzz-raster.lib": {
+      "destination": "{libdir_shared}\\harfbuzz-raster.lib",
+      "tag": "devel",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\harfbuzz-vector.dll": {
+      "destination": "{libdir_shared}\\harfbuzz-vector.dll",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src/harfbuzz-vector.lib": {
+      "destination": "{libdir_shared}\\harfbuzz-vector.lib",
+      "tag": "devel",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\harfbuzz-gpu.dll": {
+      "destination": "{libdir_shared}\\harfbuzz-gpu.dll",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src/harfbuzz-gpu.lib": {
+      "destination": "{libdir_shared}\\harfbuzz-gpu.lib",
+      "tag": "devel",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    }
+  },
+  "configure": {
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\hb-version.h": {
+      "destination": "{includedir}/harfbuzz\\hb-version.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\hb-features.h": {
+      "destination": "{includedir}/harfbuzz\\hb-features.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\harfbuzz-config.cmake": {
+      "destination": "{libdir}/cmake/harfbuzz\\harfbuzz-config.cmake",
+      "tag": null,
+      "subproject": null
+    }
+  },
+  "data": {
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\meson-private\\harfbuzz-raster.pc": {
+      "destination": "{libdir}\\pkgconfig\\harfbuzz-raster.pc",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\meson-private\\harfbuzz-vector.pc": {
+      "destination": "{libdir}\\pkgconfig\\harfbuzz-vector.pc",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\meson-private\\harfbuzz-gpu.pc": {
+      "destination": "{libdir}\\pkgconfig\\harfbuzz-gpu.pc",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\meson-private\\harfbuzz.pc": {
+      "destination": "{libdir}\\pkgconfig\\harfbuzz.pc",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\meson-private\\harfbuzz-subset.pc": {
+      "destination": "{libdir}\\pkgconfig\\harfbuzz-subset.pc",
+      "tag": "devel",
+      "subproject": null
+    }
+  },
+  "headers": {
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-raster.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-raster.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-vector.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-vector.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-gpu.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-gpu.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-aat-layout.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-aat-layout.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-aat.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-aat.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-blob.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-blob.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-buffer.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-buffer.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-common.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-common.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-cplusplus.hh": {
+      "destination": "{includedir}\\harfbuzz\\hb-cplusplus.hh",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-deprecated.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-deprecated.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-draw.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-draw.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-paint.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-paint.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-face.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-face.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-font.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-font.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-map.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-map.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-color.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-color.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-deprecated.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-deprecated.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-fetch.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-fetch.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-font.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-font.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-layout.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-layout.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-math.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-math.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-meta.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-meta.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-metrics.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-metrics.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-name.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-name.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-shape.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-shape.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot-var.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot-var.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ot.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ot.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-script-list.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-script-list.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-set.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-set.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-shape-plan.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-shape-plan.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-shape.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-shape.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-style.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-style.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-unicode.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-unicode.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb.h": {
+      "destination": "{includedir}\\harfbuzz\\hb.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel\\src\\hb-version.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-version.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-ft.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-ft.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-subset.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-subset.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-subset-serialize.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-subset-serialize.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\src\\15.1.0-fb4caa3db6.clean\\src\\hb-subset-depend.h": {
+      "destination": "{includedir}\\harfbuzz\\hb-subset-depend.h",
+      "tag": "devel",
+      "subproject": null
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/sheenbidi/x64-windows-dbg",
+  "command": "\"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe\"   -DSB_CONFIG_DLL_EXPORT -DSB_CONFIG_UNITY -DSheenBidi_EXPORTS -ID:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\sheenbidi\\src\\v3.0.0-0d045e9553.clean\\Headers -ID:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\sheenbidi\\src\\v3.0.0-0d045e9553.clean\\Source  /nologo /DWIN32 /D_WINDOWS /utf-8 /MP  /MDd /Z7 /Ob0 /Od /RTC1  -MDd /utf-8 /FoCMakeFiles\\SheenBidi.dir\\Source\\SheenBidi.c.obj /FdCMakeFiles\\SheenBidi.dir\\ /FS -c D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\sheenbidi\\src\\v3.0.0-0d045e9553.clean\\Source\\SheenBidi.c",
+  "file": "D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/sheenbidi/src/v3.0.0-0d045e9553.clean/Source/SheenBidi.c",
+  "output": "D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/sheenbidi/x64-windows-dbg/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.obj"
+}
+]

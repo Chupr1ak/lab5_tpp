@@ -1,0 +1,11 @@
+@PACKAGE_INIT@
+
+if("@LINK_WITH_PTHREAD@")
+  include(CMakeFindDependencyMacro)
+  if(WIN32 AND NOT MINGW)
+    find_dependency(PThreads4W)
+  else()
+    find_dependency(Threads)
+  endif()
+endif()
+include("${CMAKE_CURRENT_LIST_DIR}/MbedTLSTargets.cmake")

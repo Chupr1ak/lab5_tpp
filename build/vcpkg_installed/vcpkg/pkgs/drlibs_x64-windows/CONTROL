@@ -1,0 +1,6 @@
+Package: drlibs
+Version: 2026-03-03
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 3f682a68ef6221524e381aea87fbd7448d18e2dd92a98a788b15239e516f00bc
+Description: Single-file audio decoding libraries for C/C++

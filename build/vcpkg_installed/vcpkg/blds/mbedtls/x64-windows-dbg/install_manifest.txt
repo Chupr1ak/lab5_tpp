@@ -1,0 +1,12 @@
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/cmake/MbedTLS/MbedTLSConfig.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/cmake/MbedTLS/MbedTLSConfigVersion.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/cmake/MbedTLS/MbedTLSTargets.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/cmake/MbedTLS/MbedTLSTargets-debug.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/everest.lib
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/p256m.lib
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/mbedcrypto.lib
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/mbedx509.lib
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/mbedtls.lib
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/pkgconfig/mbedcrypto.pc
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/pkgconfig/mbedtls.pc
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/mbedtls_x64-windows/debug/lib/pkgconfig/mbedx509.pc

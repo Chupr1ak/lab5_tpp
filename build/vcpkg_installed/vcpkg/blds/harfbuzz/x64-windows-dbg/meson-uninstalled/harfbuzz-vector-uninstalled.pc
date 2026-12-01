@@ -1,0 +1,13 @@
+prefix=D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/harfbuzz/x64-windows-dbg
+includedir=${prefix}/../include
+libdir=${prefix}/lib
+srcdir=D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/harfbuzz/src/15.1.0-fb4caa3db6.clean
+
+Name: harfbuzz-vector
+Description: HarfBuzz vector converter
+Version: 15.1.0
+Requires: harfbuzz =  15.1.0
+Requires.private: freetype2 >=  20.0.14
+Libs: -L${prefix}/src -lharfbuzz-vector
+Libs.private: -L${prefix}/src -lharfbuzz
+Cflags: -I${prefix} -I${srcdir} -I${prefix}/src -I${srcdir}/src

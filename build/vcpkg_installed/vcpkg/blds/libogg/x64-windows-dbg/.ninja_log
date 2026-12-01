@@ -1,0 +1,6 @@
+# ninja log v7
+13	109	8177950485073095	CMakeFiles/ogg.dir/src/bitwise.c.obj	4bd47d83290c57cd
+19	115	8177950485142913	CMakeFiles/ogg.dir/src/framing.c.obj	7d32e55a575068cb
+115	425	8177950488945195	ogg.dll	d935c5948bd3eaa2
+115	425	8177950488945195	ogg.lib	d935c5948bd3eaa2
+425	592	8177950489204528	CMakeFiles/install.util	86bb04b22d619a1a

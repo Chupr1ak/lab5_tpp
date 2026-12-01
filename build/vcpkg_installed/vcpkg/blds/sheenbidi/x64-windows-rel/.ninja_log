@@ -1,0 +1,5 @@
+# ninja log v7
+13	1140	8177944047869036	CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.obj	66372d317bb50fd6
+1143	1282	8177944060339800	SheenBidi.dll	e3d0dde67ca23652
+1143	1282	8177944060339800	SheenBidi.lib	e3d0dde67ca23652
+1282	1422	8177944060561026	CMakeFiles/install.util	aee2a7cfd6879fcd

@@ -1,0 +1,7 @@
+Package: brotli
+Version: 1.2.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e75450fb274a970e1af0f570489585d20334f38112765bbdc19912c3b64984b0
+Description: a generic-purpose lossless compression algorithm that compresses data using a combination of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling.

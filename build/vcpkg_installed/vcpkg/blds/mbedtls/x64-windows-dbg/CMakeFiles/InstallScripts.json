@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/framework/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/include/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/3rdparty/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/3rdparty/everest/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/3rdparty/p256-m/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/library/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/mbedtls/x64-windows-dbg/pkgconfig/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

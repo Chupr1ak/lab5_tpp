@@ -1,0 +1,12 @@
+prefix=${pcfiledir}/../..
+includedir=${prefix}/../include
+libdir=${prefix}/lib
+
+Name: harfbuzz-vector
+Description: HarfBuzz vector converter
+Version: 15.1.0
+Requires: harfbuzz =  15.1.0
+Requires.private: freetype2 >=  20.0.14
+Libs: -L${libdir} -lharfbuzz-vector
+Libs.private: -L${libdir} -lharfbuzz
+Cflags: -I${includedir}/harfbuzz

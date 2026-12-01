@@ -1,0 +1,584 @@
+[
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-aat-layout.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-aat-layout.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-aat-layout.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-aat-layout.cc",
+    "output": "src/harfbuzz.dll.p/hb-aat-layout.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-aat-map.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-aat-map.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-aat-map.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-aat-map.cc",
+    "output": "src/harfbuzz.dll.p/hb-aat-map.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-blob.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-blob.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-blob.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-blob.cc",
+    "output": "src/harfbuzz.dll.p/hb-blob.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-buffer-serialize.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-buffer-serialize.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-buffer-serialize.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-buffer-serialize.cc",
+    "output": "src/harfbuzz.dll.p/hb-buffer-serialize.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-buffer-verify.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-buffer-verify.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-buffer-verify.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-buffer-verify.cc",
+    "output": "src/harfbuzz.dll.p/hb-buffer-verify.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-buffer.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-buffer.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-buffer.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-buffer.cc",
+    "output": "src/harfbuzz.dll.p/hb-buffer.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-common.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-common.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-common.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-common.cc",
+    "output": "src/harfbuzz.dll.p/hb-common.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-draw.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-draw.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-draw.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-draw.cc",
+    "output": "src/harfbuzz.dll.p/hb-draw.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-paint.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-paint.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-paint.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-paint.cc",
+    "output": "src/harfbuzz.dll.p/hb-paint.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-paint-bounded.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-paint-bounded.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-paint-bounded.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-paint-bounded.cc",
+    "output": "src/harfbuzz.dll.p/hb-paint-bounded.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-paint-extents.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-paint-extents.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-paint-extents.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-paint-extents.cc",
+    "output": "src/harfbuzz.dll.p/hb-paint-extents.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-face.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-face.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-face.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-face.cc",
+    "output": "src/harfbuzz.dll.p/hb-face.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-face-builder.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-face-builder.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-face-builder.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-face-builder.cc",
+    "output": "src/harfbuzz.dll.p/hb-face-builder.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-fallback-shape.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-fallback-shape.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-fallback-shape.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-fallback-shape.cc",
+    "output": "src/harfbuzz.dll.p/hb-fallback-shape.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-font.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-font.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-font.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-font.cc",
+    "output": "src/harfbuzz.dll.p/hb-font.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-map.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-map.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-map.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-map.cc",
+    "output": "src/harfbuzz.dll.p/hb-map.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-number.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-number.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-number.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-number.cc",
+    "output": "src/harfbuzz.dll.p/hb-number.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-cff1-table.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-cff1-table.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff1-table.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff1-table.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-cff1-table.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-cff2-table.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-cff2-table.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff2-table.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff2-table.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-cff2-table.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-color.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-color.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-color.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-color.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-color.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-face.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-face.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-face.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-face.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-face.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-fetch.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-fetch.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-fetch.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-fetch.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-fetch.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-font.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-font.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-font.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-font.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-font.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-outline.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-outline.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-outline.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-outline.cc",
+    "output": "src/harfbuzz.dll.p/hb-outline.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\OT_Var_VARC_VARC.cc.pdb\" /Fosrc/harfbuzz.dll.p/OT_Var_VARC_VARC.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/OT/Var/VARC/VARC.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/OT/Var/VARC/VARC.cc",
+    "output": "src/harfbuzz.dll.p/OT_Var_VARC_VARC.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-layout.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-layout.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-layout.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-layout.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-layout.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-map.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-map.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-map.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-map.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-map.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-math.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-math.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-math.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-math.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-math.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-meta.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-meta.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-meta.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-meta.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-meta.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-metrics.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-metrics.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-metrics.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-metrics.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-metrics.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-name.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-name.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-name.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-name.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-name.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-arabic.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-arabic.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-arabic.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-arabic.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-arabic.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-default.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-default.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-default.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-default.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-default.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-hangul.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-hangul.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-hangul.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-hangul.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-hangul.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-hebrew.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-hebrew.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-hebrew.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-hebrew.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-hebrew.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-indic-table.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-indic-table.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-indic-table.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-indic-table.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-indic-table.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-indic.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-indic.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-indic.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-indic.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-indic.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-khmer.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-khmer.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-khmer.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-khmer.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-khmer.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-myanmar.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-myanmar.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-myanmar.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-myanmar.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-myanmar.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-syllabic.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-syllabic.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-syllabic.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-syllabic.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-syllabic.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-thai.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-thai.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-thai.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-thai.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-thai.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-use.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-use.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-use.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-use.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-use.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shaper-vowel-constraints.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shaper-vowel-constraints.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-vowel-constraints.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shaper-vowel-constraints.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shaper-vowel-constraints.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shape-fallback.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shape-fallback.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shape-fallback.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shape-fallback.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shape-fallback.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shape-normalize.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shape-normalize.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shape-normalize.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shape-normalize.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shape-normalize.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-shape.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-shape.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shape.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-shape.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-shape.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-tag.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-tag.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-tag.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-tag.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-tag.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ot-var.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ot-var.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-var.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-var.cc",
+    "output": "src/harfbuzz.dll.p/hb-ot-var.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-set.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-set.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-set.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-set.cc",
+    "output": "src/harfbuzz.dll.p/hb-set.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-shape-plan.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-shape-plan.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-shape-plan.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-shape-plan.cc",
+    "output": "src/harfbuzz.dll.p/hb-shape-plan.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-shape.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-shape.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-shape.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-shape.cc",
+    "output": "src/harfbuzz.dll.p/hb-shape.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-shaper.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-shaper.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-shaper.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-shaper.cc",
+    "output": "src/harfbuzz.dll.p/hb-shaper.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-static.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-static.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "output": "src/harfbuzz.dll.p/hb-static.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-style.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-style.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-style.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-style.cc",
+    "output": "src/harfbuzz.dll.p/hb-style.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ucd.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ucd.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ucd.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ucd.cc",
+    "output": "src/harfbuzz.dll.p/hb-ucd.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-unicode.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-unicode.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-unicode.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-unicode.cc",
+    "output": "src/harfbuzz.dll.p/hb-unicode.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include/libpng16\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz.dll.p\\hb-ft.cc.pdb\" /Fosrc/harfbuzz.dll.p/hb-ft.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ft.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ft.cc",
+    "output": "src/harfbuzz.dll.p/hb-ft.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\OT_Var_VARC_VARC.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/OT_Var_VARC_VARC.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/OT/Var/VARC/VARC.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/OT/Var/VARC/VARC.cc",
+    "output": "src/harfbuzz-subset.dll.p/OT_Var_VARC_VARC.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-number.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-number.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-number.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-number.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-number.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-ot-cff1-table.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-ot-cff1-table.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff1-table.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff1-table.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-ot-cff1-table.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-ot-cff2-table.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-ot-cff2-table.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff2-table.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-ot-cff2-table.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-ot-cff2-table.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-static.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-static.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-static.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-cff-common.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-cff-common.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-cff-common.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-cff-common.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-cff-common.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-cff1.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-cff1.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-cff1.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-cff1.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-cff1.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-cff2.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-cff2.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-cff2.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-cff2.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-cff2.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-input.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-input.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-input.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-input.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-input.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-instancer-iup.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-instancer-iup.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-instancer-iup.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-instancer-iup.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-instancer-iup.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-instancer-solver.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-instancer-solver.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-instancer-solver.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-instancer-solver.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-instancer-solver.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-plan.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-plan.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-plan.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-plan.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-plan.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-plan-layout.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-plan-layout.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-plan-layout.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-plan-layout.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-plan-layout.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-plan-var.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-plan-var.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-plan-var.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-plan-var.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-plan-var.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-serialize.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-serialize.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-serialize.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-serialize.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-serialize.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-table-layout.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-table-layout.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-layout.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-layout.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-table-layout.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-table-var.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-table-var.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-var.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-var.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-table-var.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-table-cff.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-table-cff.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-cff.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-cff.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-table-cff.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-table-color.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-table-color.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-color.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-color.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-table-color.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset-table-other.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset-table-other.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-other.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset-table-other.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset-table-other.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\graph_gsubgpos-context.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/graph_gsubgpos-context.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/graph/gsubgpos-context.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/graph/gsubgpos-context.cc",
+    "output": "src/harfbuzz-subset.dll.p/graph_gsubgpos-context.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-subset.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-subset.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-subset.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-subset.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-subset.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-subset.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-subset.dll.p\\hb-depend.cc.pdb\" /Fosrc/harfbuzz-subset.dll.p/hb-depend.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-depend.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-depend.cc",
+    "output": "src/harfbuzz-subset.dll.p/hb-depend.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-raster.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-raster.dll.p\\hb-raster-image.cc.pdb\" /Fosrc/harfbuzz-raster.dll.p/hb-raster-image.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-raster-image.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-raster-image.cc",
+    "output": "src/harfbuzz-raster.dll.p/hb-raster-image.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-raster.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-raster.dll.p\\hb-raster-draw.cc.pdb\" /Fosrc/harfbuzz-raster.dll.p/hb-raster-draw.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-raster-draw.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-raster-draw.cc",
+    "output": "src/harfbuzz-raster.dll.p/hb-raster-draw.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-raster.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-raster.dll.p\\hb-raster-paint.cc.pdb\" /Fosrc/harfbuzz-raster.dll.p/hb-raster-paint.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-raster-paint.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-raster-paint.cc",
+    "output": "src/harfbuzz-raster.dll.p/hb-raster-paint.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-raster.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-raster.dll.p\\hb-static.cc.pdb\" /Fosrc/harfbuzz-raster.dll.p/hb-static.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "output": "src/harfbuzz-raster.dll.p/hb-static.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-zlib.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-zlib.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-zlib.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-zlib.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-zlib.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-vector.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-vector.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-vector.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-vector.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-vector.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-vector-draw.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-vector-draw.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-vector-draw.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-vector-draw.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-vector-draw.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-vector-path.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-vector-path.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-vector-path.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-vector-path.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-vector-path.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-vector-paint.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-vector-paint.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-vector-paint.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-vector-paint.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-vector-paint.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-vector-paint-svg.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-vector-paint-svg.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-vector-paint-svg.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-vector-paint-svg.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-vector-paint-svg.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-vector-paint-pdf.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-vector-paint-pdf.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-vector-paint-pdf.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-vector-paint-pdf.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-vector-paint-pdf.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-vector.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-vector.dll.p\\hb-static.cc.pdb\" /Fosrc/harfbuzz-vector.dll.p/hb-static.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "output": "src/harfbuzz-vector.dll.p/hb-static.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-gpu.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-gpu.dll.p\\hb-gpu.cc.pdb\" /Fosrc/harfbuzz-gpu.dll.p/hb-gpu.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-gpu.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-gpu.cc",
+    "output": "src/harfbuzz-gpu.dll.p/hb-gpu.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-gpu.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-gpu.dll.p\\hb-gpu-draw.cc.pdb\" /Fosrc/harfbuzz-gpu.dll.p/hb-gpu-draw.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-gpu-draw.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-gpu-draw.cc",
+    "output": "src/harfbuzz-gpu.dll.p/hb-gpu-draw.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-gpu.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-gpu.dll.p\\hb-gpu-paint.cc.pdb\" /Fosrc/harfbuzz-gpu.dll.p/hb-gpu-paint.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-gpu-paint.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-gpu-paint.cc",
+    "output": "src/harfbuzz-gpu.dll.p/hb-gpu-paint.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Isrc\\harfbuzz-gpu.dll.p\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"-DHB_DLL_EXPORT\" \"/Fdsrc\\harfbuzz-gpu.dll.p\\hb-static.cc.pdb\" /Fosrc/harfbuzz-gpu.dll.p/hb-static.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/src/hb-static.cc",
+    "output": "src/harfbuzz-gpu.dll.p/hb-static.cc.obj"
+  },
+  {
+    "directory": "D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\x64-windows-rel",
+    "command": "\"C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"-Iutil\\hb-gpu-encode-all.exe.p\" \"-Iutil\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\util\" \"-I.\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\" \"-Isrc\" \"-I..\\src\\15.1.0-fb4caa3db6.clean\\src\" \"-ID:/SFML_Lab/build/vcpkg_installed/x64-windows/include\" \"/MD\" \"/nologo\" \"/utf-8\" \"/Zc:__cplusplus\" \"/W2\" \"/EHs-c-\" \"/std:c++14\" \"/permissive-\" \"/wd4244\" \"/bigobj\" \"/utf-8\" \"-DHAVE_CONFIG_H\" \"-nologo\" \"-DWIN32\" \"-D_WINDOWS\" \"-utf-8\" \"-GR\" \"-EHsc\" \"-MP\" \"-MD\" \"-O2\" \"-Oi\" \"-Gy\" \"-DNDEBUG\" \"-Z7\" \"/showIncludes\" \"/Fdutil\\hb-gpu-encode-all.exe.p\\hb-gpu-encode-all.cc.pdb\" /Foutil/hb-gpu-encode-all.exe.p/hb-gpu-encode-all.cc.obj \"/c\" ../src/15.1.0-fb4caa3db6.clean/util/hb-gpu-encode-all.cc",
+    "file": "../src/15.1.0-fb4caa3db6.clean/util/hb-gpu-encode-all.cc",
+    "output": "util/hb-gpu-encode-all.exe.p/hb-gpu-encode-all.cc.obj"
+  }
+]

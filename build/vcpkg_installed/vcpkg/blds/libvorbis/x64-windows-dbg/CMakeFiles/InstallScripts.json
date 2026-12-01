@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/libvorbis/x64-windows-dbg/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/libvorbis/x64-windows-dbg/lib/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

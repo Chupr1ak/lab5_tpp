@@ -1,0 +1,20 @@
+# ninja log v7
+40	269	8177936087796900	CMakeFiles/zlib.dir/gzclose.c.obj	a5f7f98ddf978c3e
+19	327	8177936087587455	CMakeFiles/zlib.dir/compress.c.obj	ff9ad2f1028ec43c
+25	534	8177936087637301	CMakeFiles/zlib.dir/crc32.c.obj	b972be6dc24e7062
+47	566	8177936087866693	CMakeFiles/zlib.dir/gzlib.c.obj	219be5697a6aca88
+55	613	8177936087939031	CMakeFiles/zlib.dir/gzread.c.obj	d12658fb390a6230
+61	654	8177936088008724	CMakeFiles/zlib.dir/gzwrite.c.obj	979efca3f476f2b0
+13	668	8177936087527975	CMakeFiles/zlib.dir/adler32.c.obj	1ac8b4838c80b333
+614	922	8177936093536126	CMakeFiles/zlib.dir/uncompr.c.obj	65222358ec9dbfbe
+655	985	8177936093946700	CMakeFiles/zlib.dir/zutil.c.obj	c65f8e255cfd6bcd
+535	999	8177936092746665	CMakeFiles/zlib.dir/inffast.c.obj	d53d19cd0ae79c77
+328	1004	8177936090676712	CMakeFiles/zlib.dir/inftrees.c.obj	991c7b467c706572
+279	1058	8177936090188025	CMakeFiles/zlib.dir/infback.c.obj	ca8e5184072a07e9
+669	1089	8177936094086557	CMakeFiles/zlib.dir/win32/zlib-cmake.rc.res	51e4095fd979ea74
+29	1123	8177936087687170	CMakeFiles/zlib.dir/deflate.c.obj	177f642616d1b320
+567	1173	8177936093066542	CMakeFiles/zlib.dir/trees.c.obj	dbcba798ca830694
+69	1233	8177936088088508	CMakeFiles/zlib.dir/inflate.c.obj	2135071d3d8908f3
+1233	1401	8177936101179797	libz.dll	5c281f48d1c6312
+1233	1401	8177936101179797	libz.lib	5c281f48d1c6312
+1402	1552	8177936101409619	CMakeFiles/install.util	55128cbec50fe281

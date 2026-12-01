@@ -1,0 +1,10 @@
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/lib/ogg.lib
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/bin/ogg.dll
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/include/ogg/config_types.h
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/include/ogg/ogg.h
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/include/ogg/os_types.h
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/lib/cmake/Ogg/OggTargets.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/lib/cmake/Ogg/OggTargets-release.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/lib/cmake/Ogg/OggConfig.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/lib/cmake/Ogg/OggConfigVersion.cmake
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libogg_x64-windows/lib/pkgconfig/ogg.pc

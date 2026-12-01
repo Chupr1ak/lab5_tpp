@@ -1,0 +1,5 @@
+# ninja log v7
+9	454	8177935335374095	CMakeFiles/wepoll.dir/wepoll.c.obj	19734301f7d5834b
+455	610	8177935341168878	wepoll.dll	5ffdfd95d410ecaf
+455	610	8177935341168878	wepoll.lib	5ffdfd95d410ecaf
+611	690	8177935341378680	CMakeFiles/install.util	6f4eac752f1f307

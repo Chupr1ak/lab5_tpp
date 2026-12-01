@@ -1,0 +1,3 @@
+D:/SFML_Lab/build/CMakeFiles/SFML_Lab.dir
+D:/SFML_Lab/build/CMakeFiles/edit_cache.dir
+D:/SFML_Lab/build/CMakeFiles/rebuild_cache.dir

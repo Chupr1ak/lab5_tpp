@@ -1,0 +1,33 @@
+[options]
+icu = disabled
+graphite = disabled
+coretext = disabled
+directwrite = disabled
+glib = disabled
+gobject = disabled
+cairo = disabled
+freetype = enabled
+experimental_api = false
+gdi = disabled
+png = disabled
+zlib = disabled
+docs = disabled
+tests = disabled
+benchmark = disabled
+gpu_demo = disabled
+chafa = disabled
+introspection = disabled
+backend = ninja
+wrap_mode = nodownload
+optimization = plain
+libdir = lib
+pkgconfig.relocatable = true
+debug = true
+prefix = D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/harfbuzz_x64-windows/debug
+includedir = ../include
+pkg_config_path = ['D:/SFML_Lab/build/vcpkg_installed/x64-windows/debug/lib/pkgconfig','D:/SFML_Lab/build/vcpkg_installed/x64-windows/share/pkgconfig']
+cmake_prefix_path = ['D:/SFML_Lab/build/vcpkg_installed/x64-windows/debug','D:/SFML_Lab/build/vcpkg_installed/x64-windows','D:/SFML_Lab/build/vcpkg_installed/x64-windows/share']
+
+[properties]
+native_file = ['D:\\SFML_Lab\\build\\vcpkg_installed\\vcpkg\\blds\\harfbuzz\\meson-x64-windows-dbg.log']
+

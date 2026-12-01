@@ -1,0 +1,8 @@
+Package: wepoll
+Version: 1.5.8
+Port-Version: 3
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 9cfc840a8c5936031a3977d3737569a18c34bdeb396416c32f4a5b09765e32c2
+Description: Fast epoll for windows

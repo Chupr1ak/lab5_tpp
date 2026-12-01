@@ -1,0 +1,6 @@
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/wepoll/x64-windows-dbg/CMakeFiles/wepoll.dir
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/wepoll/x64-windows-dbg/CMakeFiles/edit_cache.dir
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/wepoll/x64-windows-dbg/CMakeFiles/rebuild_cache.dir
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/wepoll/x64-windows-dbg/CMakeFiles/list_install_components.dir
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/wepoll/x64-windows-dbg/CMakeFiles/install.dir
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/wepoll/x64-windows-dbg/CMakeFiles/install/local.dir

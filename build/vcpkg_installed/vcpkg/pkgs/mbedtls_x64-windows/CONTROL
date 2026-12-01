@@ -1,0 +1,15 @@
+Package: mbedtls
+Version: 3.6.5
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e4555bc9e7550c664ba35795ef4413e99239ef1f4b061fab47abbd610c09695c
+Description: An open source, portable, easy to use, readable and flexible SSL library
+
+Package: mbedtls
+Feature: pthreads
+Depends: pthreads
+Architecture: x64-windows
+Multi-Arch: same
+Description: Multi-threading support

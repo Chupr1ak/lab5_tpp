@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/libssh2/x64-windows-rel/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/libssh2/x64-windows-rel/src/cmake_install.cmake",
+		"D:/SFML_Lab/build/vcpkg_installed/vcpkg/blds/libssh2/x64-windows-rel/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

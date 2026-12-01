@@ -1,0 +1,11 @@
+prefix=D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libflac_x64-windows
+exec_prefix=D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libflac_x64-windows
+libdir=D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libflac_x64-windows/lib
+includedir=D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/libflac_x64-windows/include
+
+Name: FLAC++
+Description: Free Lossless Audio Codec Library (C++ API)
+Version: 1.5.0
+Requires: flac
+Libs: -L${libdir} -lFLAC++
+Cflags: -I${includedir}

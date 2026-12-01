@@ -1,0 +1,6 @@
+Package: cpp-unicodelib
+Version: 2026-09-05
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0985bb245ead1997f7e87ff06dd9333eddc0e21e99922547c814c0daf6551382
+Description: A C++17 header-only Unicode library. (Unicode 17.0.0)

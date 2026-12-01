@@ -1,0 +1,6 @@
+Package: qoi
+Version: 2026-09-27
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 04ab63adc0653675192e2f68bf81b2ca366dc02720b2d54f2251240455b33897
+Description: The Quite OK Image Format for fast, lossless image compression

@@ -1,0 +1,369 @@
+Package: egl-registry
+Version: 2026-11-06
+Architecture: x64-windows
+Multi-Arch: same
+Abi: df2cb1748f0c4b6d12ff0b89b3d1f6c607a296502e32943a6c9e4ac50980b114
+Description: EGL API and Extension Registry
+Status: install ok installed
+
+Package: opengl-registry
+Version: 2026-08-03
+Depends: egl-registry
+Architecture: x64-windows
+Multi-Arch: same
+Abi: cffca1ebb74047efc49fa0032077c3c9afb4871f4a2b640ba2b6479511b0e9db
+Description: OpenGL, OpenGL ES, and OpenGL ES-SC API and Extension Registry
+Status: install ok installed
+
+Package: opengl
+Version: 2022-12-04
+Port-Version: 3
+Depends: opengl-registry
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6d0e58625053dccedcc3bfeb7aa42586c3f85025a6ee7424dea6751aaa7de2cd
+Description: Open Graphics Library (OpenGL)[3][4][5] is a cross-language, cross-platform application programming interface (API) for rendering 2D and 3D vector graphics.
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 8acfb33538ce3559141cf01ee368654666f0e8d75f8ca8193af99610d75c19cb
+Status: install ok installed
+
+Package: wepoll
+Version: 1.5.8
+Port-Version: 3
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 9cfc840a8c5936031a3977d3737569a18c34bdeb396416c32f4a5b09765e32c2
+Description: Fast epoll for windows
+Status: install ok installed
+
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4b022bfc375f020539cbdbb7edd72c32195ba920e35274a00e19bbceb4511147
+Status: install ok installed
+
+Package: pthreads
+Version: 3.0.0
+Port-Version: 14
+Depends: vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5c90cbc05f7b054cb828ac5539407b66cdf53f3bdc1d44d7b7dc683d73bbad2f
+Description: Meta-package that provides PThreads4W on Windows, or assumes presence of system pthreads on POSIX systems.
+Status: install ok installed
+
+Package: mbedtls
+Version: 3.6.5
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e4555bc9e7550c664ba35795ef4413e99239ef1f4b061fab47abbd610c09695c
+Description: An open source, portable, easy to use, readable and flexible SSL library
+Status: install ok installed
+
+Package: mbedtls
+Feature: pthreads
+Depends: pthreads
+Architecture: x64-windows
+Multi-Arch: same
+Description: Multi-threading support
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6c517b1e048223df1d7e79df12c8bc2e44791a16b9457c01ef95f8f3d38083ea
+Description: A compression library
+Status: install ok installed
+
+Package: vcpkg-cmake-get-vars
+Version: 2025-05-29
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: f30473ab100b27c33ed1702ee2d081237c2502abfbeea148a5535a361c4bc13c
+Status: install ok installed
+
+Package: openssl
+Version: 3.6.5
+Port-Version: 2
+Depends: vcpkg-cmake, vcpkg-cmake-config, vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: d13cd783dd41873bc74e925d7c2497c070e0c009605ec81083013580c5d3f2cb
+Description: OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
+Status: install ok installed
+
+Package: libssh2
+Version: 1.11.1
+Port-Version: 3
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4037dd25d1602ae2efbc1f80c699b12b8d4e6cd43a964e6e1be1519fa6469e19
+Description: libssh2 is a client-side C library implementing the SSH2 protocol.
+Default-Features: openssl, zlib
+Status: install ok installed
+
+Package: libssh2
+Feature: openssl
+Depends: openssl
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use the openssl crypto backend
+Status: install ok installed
+
+Package: libssh2
+Feature: zlib
+Depends: zlib
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use compression via zlib
+Status: install ok installed
+
+Package: stb
+Version: 2026-08-02
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 697554366c223e71e174e23c9b6ee4eee77edcb79dc3b20d5575f64b14c75735
+Description: public domain header-only libraries
+Status: install ok installed
+
+Package: sheenbidi
+Version: 3.0.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c484d8eaaa0b64f45db7ea0e7efd64fc737c4866a095ada621d995dd3cae4ab2
+Description: SheenBidi is a lightweight, fast and stable implementation of the Unicode Bidirectional Algorithm.
+Status: install ok installed
+
+Package: qoi
+Version: 2026-09-27
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 04ab63adc0653675192e2f68bf81b2ca366dc02720b2d54f2251240455b33897
+Description: The Quite OK Image Format for fast, lossless image compression
+Status: install ok installed
+
+Package: libpng
+Version: 1.6.59
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config, zlib
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ae449137ce304044f2752d2aad69bb9eaf9140b780b789bb2085b2af59f7bf41
+Description: libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files
+Status: install ok installed
+
+Package: bzip2
+Version: 1.0.8
+Port-Version: 6
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 58fad6b84e33f333b710a74ac324789b8dc1d49458781a988cfe467cb1459dc1
+Description: bzip2 is a freely available, patent free, high-quality data compressor. It typically compresses files to within 10% to 15% of the best available techniques (the PPM family of statistical compressors), whilst being around twice as fast at compression and six times faster at decompression.
+Default-Features: tool
+Status: install ok installed
+
+Package: bzip2
+Feature: tool
+Architecture: x64-windows
+Multi-Arch: same
+Description: Builds bzip2 executable
+Status: install ok installed
+
+Package: brotli
+Version: 1.2.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e75450fb274a970e1af0f570489585d20334f38112765bbdc19912c3b64984b0
+Description: a generic-purpose lossless compression algorithm that compresses data using a combination of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling.
+Status: install ok installed
+
+Package: freetype
+Version: 2.15.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 111e673d513810b774847b59686bf32bf8e68fc7c70a000002152b8149dfc33c
+Description: A library to render fonts.
+Default-Features: brotli, bzip2, png, zlib
+Status: install ok installed
+
+Package: freetype
+Feature: brotli
+Depends: brotli
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support decompression of WOFF2 streams
+Status: install ok installed
+
+Package: freetype
+Feature: bzip2
+Depends: bzip2
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support bzip2 compressed fonts.
+Status: install ok installed
+
+Package: freetype
+Feature: png
+Depends: libpng
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support PNG compressed OpenType embedded bitmaps.
+Status: install ok installed
+
+Package: freetype
+Feature: zlib
+Depends: zlib
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use zlib instead of internal library for DEFLATE
+Status: install ok installed
+
+Package: vcpkg-tool-meson
+Version: 1.12.1
+Port-Version: 2
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 285448f0e67e6c7baf66c130b388d85746b7bb56d25449e9545c6c2336369ac5
+Description: Meson build system
+Status: install ok installed
+
+Package: harfbuzz
+Version: 15.1.0
+Port-Version: 1
+Depends: vcpkg-tool-meson
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 96a1c76ad1911cdadf31bfd1a52ced13ea93df33c8f4b57bed384822db719913
+Description: HarfBuzz OpenType text shaping engine
+Default-Features: freetype
+Status: install ok installed
+
+Package: harfbuzz
+Feature: freetype
+Depends: freetype
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable FreeType support
+Status: install ok installed
+
+Package: cpp-unicodelib
+Version: 2026-09-05
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0985bb245ead1997f7e87ff06dd9333eddc0e21e99922547c814c0daf6551382
+Description: A C++17 header-only Unicode library. (Unicode 17.0.0)
+Status: install ok installed
+
+Package: miniaudio
+Version: 0.11.26
+Architecture: x64-windows
+Multi-Arch: same
+Abi: d0e11a092cd792d67ea373336fe022457daf9881577d371c9a9886e744e5d18d
+Description: Audio playback and capture library written in C, in a single source file
+Status: install ok installed
+
+Package: libogg
+Version: 1.3.6
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: effd2dffd41b2f0a8aed994bf8901953409248ef48ba9a1a10793b83d2afe0e9
+Description: Ogg is a multimedia container format, and the native file and stream format for the Xiph.org multimedia codecs.
+Status: install ok installed
+
+Package: libvorbis
+Version: 1.3.7
+Port-Version: 4
+Depends: libogg, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6b5ff0c9c7788dc8de9d08afd35a3a9849274f0ba10918cc4760e4611ad3bd0b
+Description: Ogg Vorbis is a fully open, non-proprietary, patent-and-royalty-free, general-purpose compressed audio format
+Status: install ok installed
+
+Package: libflac
+Version: 1.5.0
+Depends: libogg, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6af99faacf482619fe150c8164b2529b03c8b807646e4f689597798842c61b06
+Description: Library for manipulating FLAC files
+Default-Features: stack-protector
+Status: install ok installed
+
+Package: libflac
+Feature: stack-protector
+Architecture: x64-windows
+Multi-Arch: same
+Description: Build with stack smashing protection
+Status: install ok installed
+
+Package: drlibs
+Version: 2026-03-03
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 3f682a68ef6221524e381aea87fbd7448d18e2dd92a98a788b15239e516f00bc
+Description: Single-file audio decoding libraries for C/C++
+Status: install ok installed
+
+Package: sfml
+Version: 3.1.0
+Depends: cpp-unicodelib, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 62b5c0c0a89b73df3b3a25bed3140bf8bf7f547ca228cdb3f9c83330cd633d33
+Description: Simple and fast multimedia library
+Default-Features: audio, graphics, network, window
+Status: install ok installed
+
+Package: sfml
+Feature: audio
+Depends: drlibs, libflac, libogg, libvorbis, miniaudio
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use sfml-audio library
+Status: install ok installed
+
+Package: sfml
+Feature: graphics
+Depends: freetype, harfbuzz, qoi, sheenbidi, stb
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use sfml-graphics library
+Status: install ok installed
+
+Package: sfml
+Feature: network
+Depends: libssh2, mbedtls, wepoll
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use sfml-network library
+Status: install ok installed
+
+Package: sfml
+Feature: window
+Depends: opengl
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use sfml-window library
+Status: install ok installed
+

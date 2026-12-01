@@ -1,0 +1,10 @@
+prefix=D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/sheenbidi_x64-windows/debug
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: SheenBidi
+Description: SheenBidi is a lightweight, fast and stable implementation of the Unicode Bidirectional Algorithm.
+URL: https://github.com/Tehreer/SheenBidi
+Version: 3.0.0
+Libs: -L${libdir} -lSheenBidi
+Cflags: -I${includedir} -DSB_CONFIG_DLL_IMPORT

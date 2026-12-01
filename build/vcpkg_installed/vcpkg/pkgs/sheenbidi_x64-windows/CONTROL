@@ -1,0 +1,7 @@
+Package: sheenbidi
+Version: 3.0.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c484d8eaaa0b64f45db7ea0e7efd64fc737c4866a095ada621d995dd3cae4ab2
+Description: SheenBidi is a lightweight, fast and stable implementation of the Unicode Bidirectional Algorithm.

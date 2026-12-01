@@ -1,0 +1,10 @@
+{
+  "version": "15.1.0",
+  "descriptive_name": "harfbuzz",
+  "license": [
+    "unknown"
+  ],
+  "license_files": [],
+  "subproject_dir": "subprojects",
+  "subprojects": []
+}

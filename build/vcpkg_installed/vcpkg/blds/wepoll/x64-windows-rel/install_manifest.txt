@@ -1,0 +1,3 @@
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/wepoll_x64-windows/lib/wepoll.lib
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/wepoll_x64-windows/bin/wepoll.dll
+D:/SFML_Lab/build/vcpkg_installed/vcpkg/pkgs/wepoll_x64-windows/include/wepoll.h
